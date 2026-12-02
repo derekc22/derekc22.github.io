@@ -35,15 +35,12 @@ strong {
 
 /* Header Section */
 header {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
+  display: block;
   margin-bottom: 60px;
 }
 
 .header-text {
-  flex: 1;
-  padding-right: 40px;
+  padding-right: 0;
 }
 
 .name {
@@ -65,19 +62,7 @@ header {
   margin-right: 15px;
 }
 
-/* .profile-photo {
-  flex: 0 0 250px;
-  text-align: center;
-}
-
-.profile-photo img {
-  width: 230px;
-  height: 230px;
-  border-radius: 50%;
-  object-fit: cover;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-} */
-
+/* Profile image, disabled for now.
 .profile-photo {
   flex: 0 0 250px;
   text-align: center;
@@ -91,7 +76,7 @@ header {
   object-position: center 35%;
   box-shadow: 0 2px 5px rgba(0,0,0,0.1);
 }
-
+*/
 
 /* Section Headings */
 h2 {
@@ -205,17 +190,7 @@ footer {
 /* Responsive Design */
 @media (max-width: 768px) {
   header {
-    flex-direction: column-reverse;
-    align-items: center;
     text-align: center;
-  }
-
-  .header-text {
-    padding-right: 0;
-  }
-
-  .profile-photo {
-    margin-bottom: 30px;
   }
 
   .project-item {
